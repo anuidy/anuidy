@@ -6,14 +6,6 @@ CS student focusing on **Agentic RL training infrastructure** (post-training los
 
 ---
 
-## Open-Source Contributions
-
-| Repository | Issue / PR | Scope | Status |
-|---|---|---|---|
-| [THUDM/slime](https://github.com/THUDM/slime) | [#2564](https://github.com/THUDM/slime/issues/2564) | Fix per-sample loss divisor accounting when `remove_sample` filters samples during rollout/training | Issue Claimed / Fix Ready |
-
----
-
 ## Featured Project
 
 ### [agent-loopguard](https://github.com/anuidy/agent-loopguard)
